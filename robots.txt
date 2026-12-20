@@ -1,2 +1,3 @@
+# Forhaandsvisning af den nye side. Den skal ikke i soegemaskiner.
 User-agent: *
 Disallow: /
